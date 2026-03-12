@@ -7,7 +7,7 @@ It automatically detects **high CPU utilization on an EC2 instance** and sends a
 
 ## 🚀 Project Architecture
 
-![Architecture Diagram](architecture.png)
+![Architecture Diagram](screenshots/architecture.png)
 
 Flow:
 
